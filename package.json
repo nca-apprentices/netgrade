@@ -35,7 +35,7 @@
     "@capacitor/share": "^8.0.2",
     "@capacitor/status-bar": "^8.0.3",
     "@capgo/capacitor-document-scanner": "^8.4.0",
-    "@databricks/sql": "^2.0.0",
+    "@databricks/sql": "^3.2.0",
     "@ionic-native/social-sharing": "^5.36.0",
     "@ionic/core": "^8.7.17",
     "@ionic/react": "^8.7.17",
